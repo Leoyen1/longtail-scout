@@ -1,0 +1,37 @@
+name: LongTail Scout — hourly scan
+
+on:
+  schedule:
+    # Every hour, on the hour (UTC). Keeps the dashboard fresh and the brief current.
+    - cron: "0 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Run the scout
+        env:
+          # Optional: add a free CoinGecko Demo API key as a repo secret to raise
+          # the rate limit. Without it the public no-key endpoints are used.
+          COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
+        run: node scout/run.mjs
+
+      - name: Commit fresh data
+        run: |
+          git config user.name "longtail-scout"
+          git config user.email "scout@longtail-scout.local"
+          git add docs/data/latest.json docs/data/history.json
+          git diff --cached --quiet || git commit -m "scout: hourly brief $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push

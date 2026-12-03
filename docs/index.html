@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LongTail Scout — Solana Long-Tail Alpha Agent</title>
+<meta name="description" content="An autonomous AI agent that scans the CoinGecko long tail for Solana tokens and ranks them by momentum, liquidity and on-chain safety. Built for the Superteam Long Tail hackathon.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo">◉</div>
+      <div>
+        <h1>LongTail Scout</h1>
+        <p>Autonomous alpha agent for the Solana long tail · CoinGecko × Superteam Long Tail Hackathon</p>
+      </div>
+    </div>
+    <div class="run-meta">
+      <span id="run-time">Loading…</span>
+      <span id="run-stats" class="muted"></span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="brief" class="card brief" hidden>
+    <div class="brief-label">Latest alpha brief</div>
+    <h2 id="brief-headline"></h2>
+    <ol id="brief-picks" class="picks"></ol>
+    <details class="risks">
+      <summary>Read before acting — risks &amp; limits</summary>
+      <ul id="brief-risks"></ul>
+    </details>
+  </section>
+
+  <section class="card">
+    <div class="controls">
+      <input id="q" type="search" placeholder="Search token or symbol…" autocomplete="off">
+      <select id="min-score" title="Minimum score">
+        <option value="0">Score: any</option>
+        <option value="75">75+ strong only</option>
+        <option value="55" selected>55+ watch &amp; strong</option>
+        <option value="35">35+ include weak</option>
+      </select>
+      <label class="check"><input id="hide-flagged" type="checkbox"> Hide flagged</label>
+      <select id="sort" title="Sort by">
+        <option value="score">Sort: score</option>
+        <option value="volume">Sort: 24h volume</option>
+        <option value="change">Sort: 24h change</option>
+        <option value="liquidity">Sort: liquidity</option>
+      </select>
+    </div>
+
+    <div class="table-wrap">
+      <table id="rank-table">
+        <thead>
+          <tr>
+            <th>#</th><th>Token</th><th>Score</th><th>Price</th><th>24h</th>
+            <th>24h Vol</th><th>Liquidity</th><th>Safety</th><th></th>
+          </tr>
+        </thead>
+        <tbody id="rank-body">
+          <tr><td colspan="9" class="muted center">Loading live data…</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="footnote" id="universe-line"></p>
+  </section>
+
+  <section id="detail" class="card detail" hidden>
+    <button id="detail-close" class="close" aria-label="Close">×</button>
+    <div id="detail-body"></div>
+  </section>
+
+  <section class="card">
+    <h3>Brief history</h3>
+    <p class="muted">One brief per scout run (hourly). Newest first.</p>
+    <ul id="history" class="history"></ul>
+  </section>
+
+  <section class="card how">
+    <h3>How the agent scores</h3>
+    <div class="grid4">
+      <div><strong>Momentum · 30</strong><p>24h / 7d price change plus short-term volume acceleration (1h vs 24h average).</p></div>
+      <div><strong>Volume &amp; Liquidity · 25</strong><p>24h volume, DEX liquidity depth and volume relative to market cap.</p></div>
+      <div><strong>Safety · 25</strong><p>Mint &amp; freeze authority renounced (Solana RPC), pool age, liquidity depth. Active mint authority caps the score at 30.</p></div>
+      <div><strong>Discovery · 20</strong><p>Trending on CoinGecko, fresh DEX launch, or small cap with real volume.</p></div>
+    </div>
+    <p class="muted">Sources: CoinGecko free API (<code>/coins/markets?category=solana-ecosystem</code>, <code>/search/trending</code>), DexScreener (pairs, liquidity, latest profiles), Solana public RPC (mint authority). Scores are signals, not investment advice. <a href="https://github.com/Leoyen1/longtail-scout">Source code &amp; methodology →</a></p>
+  </section>
+</main>
+
+<footer class="wrap muted center">
+  LongTail Scout · open source (MIT) · Built Dec 2026 for the Superteam Long Tail hackathon · Data refreshes hourly via GitHub Actions
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
