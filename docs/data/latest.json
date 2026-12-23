@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T14:34:17.102Z",
-  "run_seconds": 55,
+  "generated_at": "2026-12-23T20:22:37.561Z",
+  "run_seconds": 56,
   "universe": {
-    "candidates": 127,
-    "enriched": 32,
+    "candidates": 129,
+    "enriched": 33,
     "ranked": 30,
     "sources": [
       "coingecko",
@@ -17,70 +17,70 @@
     ]
   },
   "brief": {
-    "headline": "Scout scanned 127 Solana tokens — top signal is HOME (78/100): up +29.9% in 24h.",
+    "headline": "Scout scanned 129 Solana tokens — top signal is ZEC (72/100): $83.67M traded in 24h.",
     "picks": [
       {
         "rank": 1,
-        "symbol": "home",
-        "name": "HOME",
-        "score": 78,
-        "price_usd": 0.00790296,
-        "change_24h": 29.87199,
+        "symbol": "zec",
+        "name": "OmniBridge Bridged Zcash (Solana)",
+        "score": 72,
+        "price_usd": 722.89,
+        "change_24h": 5.44507,
         "reasons": [
-          "up +29.9% in 24h",
-          "up +157.5% in 7 days",
-          "$132.24M traded in 24h"
+          "$83.67M traded in 24h",
+          "$1.65B DEX liquidity",
+          "mint authority renounced"
         ]
       },
       {
         "rank": 2,
-        "symbol": "zec",
-        "name": "OmniBridge Bridged Zcash (Solana)",
-        "score": 76,
-        "price_usd": 714.33,
-        "change_24h": 16.7464,
+        "symbol": "home",
+        "name": "HOME",
+        "score": 70,
+        "price_usd": 0.00799974,
+        "change_24h": 7.44522,
         "reasons": [
-          "up +16.7% in 24h",
-          "$84.61M traded in 24h",
-          "$1.65B DEX liquidity"
+          "up +181.4% in 7 days",
+          "$130.62M traded in 24h",
+          "$73.73M DEX liquidity"
         ]
       },
       {
         "rank": 3,
-        "symbol": "strk",
-        "name": "Starknet",
-        "score": 72,
-        "price_usd": 0.05337,
-        "change_24h": 15.01513,
-        "reasons": [
-          "$244.98M traded in 24h",
-          "$52.15M DEX liquidity",
-          "up +15.0% in 24h"
-        ]
-      },
-      {
-        "rank": 4,
         "symbol": "hype",
         "name": "Wormhole Bridged HYPE",
-        "score": 69,
-        "price_usd": 65.57,
-        "change_24h": -0.19526,
+        "score": 70,
+        "price_usd": 68.53,
+        "change_24h": 3.49982,
         "reasons": [
-          "$34.14M traded in 24h",
+          "$36.31M traded in 24h",
           "$1.96B DEX liquidity",
           "mint authority renounced"
         ]
       },
       {
-        "rank": 5,
-        "symbol": "zig",
-        "name": "ZIG Finance",
-        "score": 67,
-        "price_usd": 0.02667315,
-        "change_24h": 6.37593,
+        "rank": 4,
+        "symbol": "pump",
+        "name": "Pump.fun",
+        "score": 65,
+        "price_usd": 0.00281531,
+        "change_24h": 11.33142,
         "reasons": [
-          "$72.57M DEX liquidity",
-          "$6.88M traded in 24h",
+          "$146.78M traded in 24h",
+          "$19.17M DEX liquidity",
+          "mint authority renounced"
+        ]
+      },
+      {
+        "rank": 5,
+        "symbol": "ena",
+        "name": "Ethena",
+        "score": 64,
+        "price_usd": 0.126818,
+        "change_24h": 9.56971,
+        "reasons": [
+          "$414.29M traded in 24h",
+          "$959.35M DEX liquidity",
           "mint authority renounced"
         ]
       }
@@ -94,63 +94,19 @@
   "tokens": [
     {
       "rank": 1,
-      "score": 78,
-      "band": "strong",
+      "score": 72,
+      "band": "watch",
       "flags": [],
       "parts": {
-        "momentum": 26,
-        "volumeLiquidity": 25,
-        "safety": 21,
-        "discovery": 6
-      },
-      "reasons": [
-        "up +29.9% in 24h",
-        "up +157.5% in 7 days",
-        "$132.24M traded in 24h"
-      ],
-      "id": "home",
-      "symbol": "home",
-      "name": "HOME",
-      "image": "https://coin-images.coingecko.com/coins/images/54873/large/defi-app.png?1742235743",
-      "mint": "AVdJMMUi4MmdiAZaQGCQ6xCUYY1F53XQqhtXCi1wwpGK",
-      "dex": "raydium",
-      "price_usd": 0.00790296,
-      "market_cap": 34703261,
-      "volume_24h": 132241299,
-      "change_24h": 29.87199,
-      "change_7d": 157.5119,
-      "liquidity_usd": 73732059.81,
-      "dex_vol_1h": 41331.16,
-      "dex_vol_6h": 123919.34,
-      "dex_vol_24h": 704880.17,
-      "pair_age_days": 1.962617210648148,
-      "authority": {
-        "mintAuthority": null,
-        "freezeAuthority": null
-      },
-      "trending": false,
-      "is_new_profile": false,
-      "links": {
-        "coingecko": "https://www.coingecko.com/en/coins/home",
-        "dexscreener": "https://dexscreener.com/solana/AVdJMMUi4MmdiAZaQGCQ6xCUYY1F53XQqhtXCi1wwpGK",
-        "solscan": "https://solscan.io/token/AVdJMMUi4MmdiAZaQGCQ6xCUYY1F53XQqhtXCi1wwpGK"
-      }
-    },
-    {
-      "rank": 2,
-      "score": 76,
-      "band": "strong",
-      "flags": [],
-      "parts": {
-        "momentum": 14.4,
+        "momentum": 10.2,
         "volumeLiquidity": 25,
         "safety": 25,
         "discovery": 12
       },
       "reasons": [
-        "up +16.7% in 24h",
-        "$84.61M traded in 24h",
-        "$1.65B DEX liquidity"
+        "$83.67M traded in 24h",
+        "$1.65B DEX liquidity",
+        "mint authority renounced"
       ],
       "id": "omnibridge-bridged-zcash-solana",
       "symbol": "zec",
@@ -158,16 +114,16 @@
       "image": "https://coin-images.coingecko.com/coins/images/70472/large/zcash.png?1762156993",
       "mint": "F6KkTuEQN8XX9ZwdmZBkB96WvDg8YGrNNzLRXqpLJTd6",
       "dex": "raydium",
-      "price_usd": 714.33,
-      "market_cap": 71286534,
-      "volume_24h": 84614280,
-      "change_24h": 16.7464,
-      "change_7d": 15.0786,
-      "liquidity_usd": 1650344911.8,
+      "price_usd": 722.89,
+      "market_cap": 72476871,
+      "volume_24h": 83665488,
+      "change_24h": 5.44507,
+      "change_7d": 15.1227,
+      "liquidity_usd": 1650344915.9,
       "dex_vol_1h": null,
-      "dex_vol_6h": 42006.57,
-      "dex_vol_24h": 132436.83,
-      "pair_age_days": 87.36195866898149,
+      "dex_vol_6h": 40806.63,
+      "dex_vol_24h": 173234.75,
+      "pair_age_days": 87.6038593287037,
       "authority": {
         "mintAuthority": null,
         "freezeAuthority": null
@@ -181,62 +137,62 @@
       }
     },
     {
-      "rank": 3,
-      "score": 72,
+      "rank": 2,
+      "score": 70,
       "band": "watch",
       "flags": [],
       "parts": {
-        "momentum": 15.6,
+        "momentum": 18.2,
+        "volumeLiquidity": 25,
+        "safety": 21,
+        "discovery": 6
+      },
+      "reasons": [
+        "up +181.4% in 7 days",
+        "$130.62M traded in 24h",
+        "$73.73M DEX liquidity"
+      ],
+      "id": "home",
+      "symbol": "home",
+      "name": "HOME",
+      "image": "https://coin-images.coingecko.com/coins/images/54873/large/defi-app.png?1742235743",
+      "mint": "AVdJMMUi4MmdiAZaQGCQ6xCUYY1F53XQqhtXCi1wwpGK",
+      "dex": "raydium",
+      "price_usd": 0.00799974,
+      "market_cap": 35130446,
+      "volume_24h": 130621567,
+      "change_24h": 7.44522,
+      "change_7d": 181.3578,
+      "liquidity_usd": 73728592.98,
+      "dex_vol_1h": 49748.82,
+      "dex_vol_6h": 231393.05,
+      "dex_vol_24h": 710658.88,
+      "pair_age_days": 2.2045176620370373,
+      "authority": {
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "trending": false,
+      "is_new_profile": false,
+      "links": {
+        "coingecko": "https://www.coingecko.com/en/coins/home",
+        "dexscreener": "https://dexscreener.com/solana/AVdJMMUi4MmdiAZaQGCQ6xCUYY1F53XQqhtXCi1wwpGK",
+        "solscan": "https://solscan.io/token/AVdJMMUi4MmdiAZaQGCQ6xCUYY1F53XQqhtXCi1wwpGK"
+      }
+    },
+    {
+      "rank": 3,
+      "score": 70,
+      "band": "watch",
+      "flags": [],
+      "parts": {
+        "momentum": 13.6,
         "volumeLiquidity": 25,
         "safety": 25,
         "discovery": 6
       },
       "reasons": [
-        "$244.98M traded in 24h",
-        "$52.15M DEX liquidity",
-        "up +15.0% in 24h"
-      ],
-      "id": "starknet",
-      "symbol": "strk",
-      "name": "Starknet",
-      "image": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
-      "mint": "8SnedPft1eMMMaDYjYiFZk36nP8xkS7S687Aeqp6Bp71",
-      "dex": "raydium",
-      "price_usd": 0.05337,
-      "market_cap": 430996338,
-      "volume_24h": 244984810,
-      "change_24h": 15.01513,
-      "change_7d": 30.0482,
-      "liquidity_usd": 52145816.74,
-      "dex_vol_1h": null,
-      "dex_vol_6h": 42006.57,
-      "dex_vol_24h": 132436.83,
-      "pair_age_days": 80.45400284722223,
-      "authority": {
-        "mintAuthority": null,
-        "freezeAuthority": null
-      },
-      "trending": true,
-      "is_new_profile": false,
-      "links": {
-        "coingecko": "https://www.coingecko.com/en/coins/starknet",
-        "dexscreener": "https://dexscreener.com/solana/8SnedPft1eMMMaDYjYiFZk36nP8xkS7S687Aeqp6Bp71",
-        "solscan": "https://solscan.io/token/8SnedPft1eMMMaDYjYiFZk36nP8xkS7S687Aeqp6Bp71"
-      }
-    },
-    {
-      "rank": 4,
-      "score": 69,
-      "band": "watch",
-      "flags": [],
-      "parts": {
-        "momentum": 6.6,
-        "volumeLiquidity": 25,
-        "safety": 25,
-        "discovery": 12
-      },
-      "reasons": [
-        "$34.14M traded in 24h",
+        "$36.31M traded in 24h",
         "$1.96B DEX liquidity",
         "mint authority renounced"
       ],
@@ -246,21 +202,21 @@
       "image": "https://coin-images.coingecko.com/coins/images/68481/large/hype.png?1755878697",
       "mint": "D9U424Wi8QQJukgppJqJ8FybbgJnvzaS1GzTH2BHWGLT",
       "dex": "raydium",
-      "price_usd": 65.57,
-      "market_cap": 56774785,
-      "volume_24h": 34142700,
-      "change_24h": -0.19526,
-      "change_7d": 3.5405,
+      "price_usd": 68.53,
+      "market_cap": 59001156,
+      "volume_24h": 36314487,
+      "change_24h": 3.49982,
+      "change_7d": 8.2184,
       "liquidity_usd": 1960494828.33,
-      "dex_vol_1h": null,
-      "dex_vol_6h": 8.71,
+      "dex_vol_1h": 8.45,
+      "dex_vol_6h": 17.17,
       "dex_vol_24h": 43.58,
-      "pair_age_days": 92.67606546296297,
+      "pair_age_days": 92.91796746527778,
       "authority": {
         "mintAuthority": null,
         "freezeAuthority": null
       },
-      "trending": true,
+      "trending": false,
       "is_new_profile": false,
       "links": {
         "coingecko": "https://www.coingecko.com/en/coins/wormhole-bridged-hype",
@@ -269,285 +225,19 @@
       }
     },
     {
-      "rank": 5,
-      "score": 67,
+      "rank": 4,
+      "score": 65,
       "band": "watch",
       "flags": [],
       "parts": {
-        "momentum": 14.6,
-        "volumeLiquidity": 21.3,
-        "safety": 25,
-        "discovery": 6
-      },
-      "reasons": [
-        "$72.57M DEX liquidity",
-        "$6.88M traded in 24h",
-        "mint authority renounced"
-      ],
-      "id": "zignaly",
-      "symbol": "zig",
-      "name": "ZIG Finance",
-      "image": "https://coin-images.coingecko.com/coins/images/14796/large/CoinMarketCap.png?1790219143",
-      "mint": "72qShd4Svbm3mt11PJJudsbQMD1KPziGNg7gmDBCbzpP",
-      "dex": "raydium",
-      "price_usd": 0.02667315,
-      "market_cap": 37580885,
-      "volume_24h": 6875312,
-      "change_24h": 6.37593,
-      "change_7d": 7.8689,
-      "liquidity_usd": 72566389.44,
-      "dex_vol_1h": 40798.17,
-      "dex_vol_6h": 82804.75,
-      "dex_vol_24h": 173234.75,
-      "pair_age_days": 48.99381226851852,
-      "authority": {
-        "mintAuthority": null,
-        "freezeAuthority": null
-      },
-      "trending": false,
-      "is_new_profile": false,
-      "links": {
-        "coingecko": "https://www.coingecko.com/en/coins/zignaly",
-        "dexscreener": "https://dexscreener.com/solana/72qShd4Svbm3mt11PJJudsbQMD1KPziGNg7gmDBCbzpP",
-        "solscan": "https://solscan.io/token/72qShd4Svbm3mt11PJJudsbQMD1KPziGNg7gmDBCbzpP"
-      }
-    },
-    {
-      "rank": 6,
-      "score": 60,
-      "band": "watch",
-      "flags": [],
-      "parts": {
-        "momentum": 10.8,
-        "volumeLiquidity": 19.9,
-        "safety": 23,
-        "discovery": 6
-      },
-      "reasons": [
-        "$74.65M DEX liquidity",
-        "$4.25M traded in 24h",
-        "mint authority renounced"
-      ],
-      "id": "zetachain",
-      "symbol": "zeta",
-      "name": "ZetaChain",
-      "image": "https://coin-images.coingecko.com/coins/images/26718/large/Twitter_icon.png?1696525788",
-      "mint": "4gKKy8iL3RB5qcYcUyh9QRPxVMj41Tc4VG2687gdEChg",
-      "dex": "raydium",
-      "price_usd": 0.02199264,
-      "market_cap": 38552874,
-      "volume_24h": 4247157,
-      "change_24h": 5.77015,
-      "change_7d": 0.0262,
-      "liquidity_usd": 74650273.3,
-      "dex_vol_1h": 41330.76,
-      "dex_vol_6h": 123890.46,
-      "dex_vol_24h": 504097.11,
-      "pair_age_days": 14.897132777777777,
-      "authority": {
-        "mintAuthority": null,
-        "freezeAuthority": null
-      },
-      "trending": false,
-      "is_new_profile": false,
-      "links": {
-        "coingecko": "https://www.coingecko.com/en/coins/zetachain",
-        "dexscreener": "https://dexscreener.com/solana/4gKKy8iL3RB5qcYcUyh9QRPxVMj41Tc4VG2687gdEChg",
-        "solscan": "https://solscan.io/token/4gKKy8iL3RB5qcYcUyh9QRPxVMj41Tc4VG2687gdEChg"
-      }
-    },
-    {
-      "rank": 7,
-      "score": 59,
-      "band": "watch",
-      "flags": [],
-      "parts": {
-        "momentum": 11.5,
-        "volumeLiquidity": 18,
-        "safety": 23,
-        "discovery": 6
-      },
-      "reasons": [
-        "$20.79M traded in 24h",
-        "mint authority renounced",
-        "no freeze authority"
-      ],
-      "id": "jito-governance-token",
-      "symbol": "jto",
-      "name": "Jito",
-      "image": "https://coin-images.coingecko.com/coins/images/33228/large/jto.png?1701137022",
-      "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
-      "dex": "orca",
-      "price_usd": 0.154729,
-      "market_cap": 85456945,
-      "volume_24h": 20792608,
-      "change_24h": 11.10924,
-      "change_7d": 5.075,
-      "liquidity_usd": 466116,
-      "dex_vol_1h": 8402.48,
-      "dex_vol_6h": 80887.27,
-      "dex_vol_24h": 168789.27,
-      "pair_age_days": 1112.4802181828704,
-      "authority": {
-        "mintAuthority": null,
-        "freezeAuthority": null
-      },
-      "trending": false,
-      "is_new_profile": false,
-      "links": {
-        "coingecko": "https://www.coingecko.com/en/coins/jito-governance-token",
-        "dexscreener": "https://dexscreener.com/solana/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
-        "solscan": "https://solscan.io/token/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL"
-      }
-    },
-    {
-      "rank": 8,
-      "score": 56,
-      "band": "watch",
-      "flags": [],
-      "parts": {
-        "momentum": 10.1,
-        "volumeLiquidity": 21.2,
+        "momentum": 18.1,
+        "volumeLiquidity": 21.5,
         "safety": 25,
         "discovery": 0
       },
       "reasons": [
-        "$79.58M traded in 24h",
-        "$3.19M DEX liquidity",
-        "mint authority renounced"
-      ],
-      "id": "official-trump",
-      "symbol": "trump",
-      "name": "Official Trump",
-      "image": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
-      "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
-      "dex": "meteora",
-      "price_usd": 0.760172,
-      "market_cap": 280168806,
-      "volume_24h": 79575133,
-      "change_24h": 6.35296,
-      "change_7d": -6.5758,
-      "liquidity_usd": 3190793.94,
-      "dex_vol_1h": 41756.39,
-      "dex_vol_6h": 218844.16,
-      "dex_vol_24h": 526460.27,
-      "pair_age_days": 704.2243700578704,
-      "authority": {
-        "mintAuthority": null,
-        "freezeAuthority": null
-      },
-      "trending": false,
-      "is_new_profile": false,
-      "links": {
-        "coingecko": "https://www.coingecko.com/en/coins/official-trump",
-        "dexscreener": "https://dexscreener.com/solana/6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
-        "solscan": "https://solscan.io/token/6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN"
-      }
-    },
-    {
-      "rank": 9,
-      "score": 55,
-      "band": "watch",
-      "flags": [],
-      "parts": {
-        "momentum": 10.4,
-        "volumeLiquidity": 21.8,
-        "safety": 23,
-        "discovery": 0
-      },
-      "reasons": [
-        "$296.63M traded in 24h",
-        "$959.30M DEX liquidity",
-        "mint authority renounced"
-      ],
-      "id": "ethena",
-      "symbol": "ena",
-      "name": "Ethena",
-      "image": "https://coin-images.coingecko.com/coins/images/36530/large/ethena.png?1711701436",
-      "mint": "ENzREZntJnjDeUeKmz3KTDuf6eiNCvnA812LZeTE2vTq",
-      "dex": "raydium",
-      "price_usd": 0.120021,
-      "market_cap": 1631534685,
-      "volume_24h": 296628289,
-      "change_24h": 1.94492,
-      "change_7d": 19.3843,
-      "liquidity_usd": 959295695.99,
-      "dex_vol_1h": 41330.76,
-      "dex_vol_6h": 123890.36,
-      "dex_vol_24h": 704804.63,
-      "pair_age_days": 13.95820775462963,
-      "authority": {
-        "mintAuthority": null,
-        "freezeAuthority": null
-      },
-      "trending": false,
-      "is_new_profile": false,
-      "links": {
-        "coingecko": "https://www.coingecko.com/en/coins/ethena",
-        "dexscreener": "https://dexscreener.com/solana/ENzREZntJnjDeUeKmz3KTDuf6eiNCvnA812LZeTE2vTq",
-        "solscan": "https://solscan.io/token/ENzREZntJnjDeUeKmz3KTDuf6eiNCvnA812LZeTE2vTq"
-      }
-    },
-    {
-      "rank": 10,
-      "score": 55,
-      "band": "watch",
-      "flags": [
-        "very-new-pool"
-      ],
-      "parts": {
-        "momentum": 20,
-        "volumeLiquidity": 11.3,
-        "safety": 16,
-        "discovery": 8
-      },
-      "reasons": [
-        "up +462.0% in 24h",
-        "mint authority renounced",
-        "fresh launch surfacing on DEX trackers"
-      ],
-      "id": null,
-      "symbol": "Parker",
-      "name": "Parker",
-      "image": "https://cdn.dexscreener.com/cms/images/I_NxMArG8ToeS1mT?width=64&height=64&fit=crop&quality=95&format=auto",
-      "mint": "HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4",
-      "dex": "pumpswap",
-      "price_usd": 0.0001407,
-      "market_cap": 140722,
-      "volume_24h": 329572.75,
-      "change_24h": 462,
-      "change_7d": null,
-      "liquidity_usd": 24330.57,
-      "dex_vol_1h": 216238.26,
-      "dex_vol_6h": 329572.75,
-      "dex_vol_24h": 329572.75,
-      "pair_age_days": 0.07818490740740741,
-      "authority": {
-        "mintAuthority": null,
-        "freezeAuthority": null
-      },
-      "trending": false,
-      "is_new_profile": true,
-      "links": {
-        "coingecko": null,
-        "dexscreener": "https://dexscreener.com/solana/HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4",
-        "solscan": "https://solscan.io/token/HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4"
-      }
-    },
-    {
-      "rank": 11,
-      "score": 54,
-      "band": "weak",
-      "flags": [],
-      "parts": {
-        "momentum": 7.8,
-        "volumeLiquidity": 21.2,
-        "safety": 25,
-        "discovery": 0
-      },
-      "reasons": [
-        "$109.28M traded in 24h",
-        "$18.31M DEX liquidity",
+        "$146.78M traded in 24h",
+        "$19.17M DEX liquidity",
         "mint authority renounced"
       ],
       "id": "pump-fun",
@@ -556,16 +246,16 @@
       "image": "https://coin-images.coingecko.com/coins/images/67164/large/pump.jpg?1751949376",
       "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
       "dex": "pumpswap",
-      "price_usd": 0.00256439,
-      "market_cap": 891592219,
-      "volume_24h": 109282587,
-      "change_24h": 0.49905,
-      "change_7d": 10.7725,
-      "liquidity_usd": 18313463.83,
-      "dex_vol_1h": 32663.41,
-      "dex_vol_6h": 254353.04,
-      "dex_vol_24h": 2136763.87,
-      "pair_age_days": 526.9016024189815,
+      "price_usd": 0.00281531,
+      "market_cap": 978684498,
+      "volume_24h": 146782201,
+      "change_24h": 11.33142,
+      "change_7d": 20.7952,
+      "liquidity_usd": 19165735.03,
+      "dex_vol_1h": 480296.35,
+      "dex_vol_6h": 964097.62,
+      "dex_vol_24h": 2854678.06,
+      "pair_age_days": 527.1434895601852,
       "authority": {
         "mintAuthority": null,
         "freezeAuthority": null
@@ -579,37 +269,37 @@
       }
     },
     {
-      "rank": 12,
-      "score": 54,
-      "band": "weak",
+      "rank": 5,
+      "score": 64,
+      "band": "watch",
       "flags": [],
       "parts": {
-        "momentum": 7,
-        "volumeLiquidity": 21.7,
-        "safety": 25,
+        "momentum": 18.3,
+        "volumeLiquidity": 22.4,
+        "safety": 23,
         "discovery": 0
       },
       "reasons": [
-        "$85.27M traded in 24h",
-        "$460.24M DEX liquidity",
+        "$414.29M traded in 24h",
+        "$959.35M DEX liquidity",
         "mint authority renounced"
       ],
-      "id": "injective-protocol",
-      "symbol": "inj",
-      "name": "Injective",
-      "image": "https://coin-images.coingecko.com/coins/images/12882/large/Other_200x200.png?1738782212",
-      "mint": "6VuoAxntg7nFm6RH3iyWeLWuSR4A269jvP4ko4y8P9Tv",
+      "id": "ethena",
+      "symbol": "ena",
+      "name": "Ethena",
+      "image": "https://coin-images.coingecko.com/coins/images/36530/large/ethena.png?1711701436",
+      "mint": "ENzREZntJnjDeUeKmz3KTDuf6eiNCvnA812LZeTE2vTq",
       "dex": "raydium",
-      "price_usd": 4.94,
-      "market_cap": 493750426,
-      "volume_24h": 85268268,
-      "change_24h": 0.65146,
-      "change_7d": 3.7772,
-      "liquidity_usd": 460243209.42,
-      "dex_vol_1h": null,
-      "dex_vol_6h": 8.71,
-      "dex_vol_24h": 43.58,
-      "pair_age_days": 125.35578565972222,
+      "price_usd": 0.126818,
+      "market_cap": 1723935575,
+      "volume_24h": 414290696,
+      "change_24h": 9.56971,
+      "change_7d": 27.4086,
+      "liquidity_usd": 959351486.33,
+      "dex_vol_1h": 192268.82,
+      "dex_vol_6h": 373921.14,
+      "dex_vol_24h": 853163.19,
+      "pair_age_days": 14.200101493055556,
       "authority": {
         "mintAuthority": null,
         "freezeAuthority": null
@@ -617,24 +307,202 @@
       "trending": false,
       "is_new_profile": false,
       "links": {
-        "coingecko": "https://www.coingecko.com/en/coins/injective-protocol",
-        "dexscreener": "https://dexscreener.com/solana/6VuoAxntg7nFm6RH3iyWeLWuSR4A269jvP4ko4y8P9Tv",
-        "solscan": "https://solscan.io/token/6VuoAxntg7nFm6RH3iyWeLWuSR4A269jvP4ko4y8P9Tv"
+        "coingecko": "https://www.coingecko.com/en/coins/ethena",
+        "dexscreener": "https://dexscreener.com/solana/ENzREZntJnjDeUeKmz3KTDuf6eiNCvnA812LZeTE2vTq",
+        "solscan": "https://solscan.io/token/ENzREZntJnjDeUeKmz3KTDuf6eiNCvnA812LZeTE2vTq"
       }
     },
     {
-      "rank": 13,
-      "score": 52,
-      "band": "weak",
+      "rank": 6,
+      "score": 64,
+      "band": "watch",
       "flags": [],
       "parts": {
-        "momentum": 6.2,
-        "volumeLiquidity": 21.1,
+        "momentum": 14.2,
+        "volumeLiquidity": 25,
         "safety": 25,
         "discovery": 0
       },
       "reasons": [
-        "$152.23M traded in 24h",
+        "$231.70M traded in 24h",
+        "$52.15M DEX liquidity",
+        "mint authority renounced"
+      ],
+      "id": "starknet",
+      "symbol": "strk",
+      "name": "Starknet",
+      "image": "https://coin-images.coingecko.com/coins/images/26433/large/starknet.png?1696525507",
+      "mint": "8SnedPft1eMMMaDYjYiFZk36nP8xkS7S687Aeqp6Bp71",
+      "dex": "raydium",
+      "price_usd": 0.055348,
+      "market_cap": 446972827,
+      "volume_24h": 231698730,
+      "change_24h": 6.88165,
+      "change_7d": 42.9953,
+      "liquidity_usd": 52145820.83,
+      "dex_vol_1h": null,
+      "dex_vol_6h": 40806.63,
+      "dex_vol_24h": 173234.75,
+      "pair_age_days": 80.69590023148149,
+      "authority": {
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "trending": false,
+      "is_new_profile": false,
+      "links": {
+        "coingecko": "https://www.coingecko.com/en/coins/starknet",
+        "dexscreener": "https://dexscreener.com/solana/8SnedPft1eMMMaDYjYiFZk36nP8xkS7S687Aeqp6Bp71",
+        "solscan": "https://solscan.io/token/8SnedPft1eMMMaDYjYiFZk36nP8xkS7S687Aeqp6Bp71"
+      }
+    },
+    {
+      "rank": 7,
+      "score": 61,
+      "band": "watch",
+      "flags": [
+        "very-new-pool"
+      ],
+      "parts": {
+        "momentum": 20,
+        "volumeLiquidity": 12,
+        "safety": 15,
+        "discovery": 14
+      },
+      "reasons": [
+        "up +149.0% in 24h",
+        "mint authority renounced",
+        "fresh launch surfacing on DEX trackers"
+      ],
+      "id": null,
+      "symbol": "Ollie",
+      "name": "Ollie",
+      "image": "https://cdn.dexscreener.com/cms/images/molNgEnFsQ_DOqvW?width=64&height=64&fit=crop&quality=95&format=auto",
+      "mint": "2FJMuXQnmRZYmQeEc11n63wEqYozPRMMmLPdPAtqpump",
+      "dex": "pumpswap",
+      "price_usd": 0.00006287,
+      "market_cap": 62756,
+      "volume_24h": 738646.46,
+      "change_24h": 149,
+      "change_7d": null,
+      "liquidity_usd": 16627.56,
+      "dex_vol_1h": 738646.46,
+      "dex_vol_6h": 738646.46,
+      "dex_vol_24h": 738646.46,
+      "pair_age_days": 0.03990481481481482,
+      "authority": {
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "trending": false,
+      "is_new_profile": true,
+      "links": {
+        "coingecko": null,
+        "dexscreener": "https://dexscreener.com/solana/2FJMuXQnmRZYmQeEc11n63wEqYozPRMMmLPdPAtqpump",
+        "solscan": "https://solscan.io/token/2FJMuXQnmRZYmQeEc11n63wEqYozPRMMmLPdPAtqpump"
+      }
+    },
+    {
+      "rank": 8,
+      "score": 59,
+      "band": "watch",
+      "flags": [],
+      "parts": {
+        "momentum": 12.3,
+        "volumeLiquidity": 18.2,
+        "safety": 23,
+        "discovery": 6
+      },
+      "reasons": [
+        "$22.97M traded in 24h",
+        "mint authority renounced",
+        "no freeze authority"
+      ],
+      "id": "jito-governance-token",
+      "symbol": "jto",
+      "name": "Jito",
+      "image": "https://coin-images.coingecko.com/coins/images/33228/large/jto.png?1701137022",
+      "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+      "dex": "orca",
+      "price_usd": 0.158457,
+      "market_cap": 87516142,
+      "volume_24h": 22968151,
+      "change_24h": 13.5584,
+      "change_7d": 7.4955,
+      "liquidity_usd": 474443.48,
+      "dex_vol_1h": 3232.08,
+      "dex_vol_6h": 33432.11,
+      "dex_vol_24h": 180222.33,
+      "pair_age_days": 1112.7221211226852,
+      "authority": {
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "trending": false,
+      "is_new_profile": false,
+      "links": {
+        "coingecko": "https://www.coingecko.com/en/coins/jito-governance-token",
+        "dexscreener": "https://dexscreener.com/solana/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+        "solscan": "https://solscan.io/token/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL"
+      }
+    },
+    {
+      "rank": 9,
+      "score": 55,
+      "band": "watch",
+      "flags": [],
+      "parts": {
+        "momentum": 14.6,
+        "volumeLiquidity": 14.7,
+        "safety": 20,
+        "discovery": 6
+      },
+      "reasons": [
+        "$4.27M traded in 24h",
+        "mint authority renounced",
+        "no freeze authority"
+      ],
+      "id": "humidifi",
+      "symbol": "wet",
+      "name": "HumidiFi",
+      "image": "https://coin-images.coingecko.com/coins/images/70397/large/720oatTU_400x400.jpg?1765007223",
+      "mint": "WETZjtprkDMCcUxPi9PfWnowMRZkiGGHDb9rABuRZ2U",
+      "dex": "meteora",
+      "price_usd": 0.03716852,
+      "market_cap": 8548760,
+      "volume_24h": 4269985,
+      "change_24h": 9.87244,
+      "change_7d": 25.0412,
+      "liquidity_usd": 18558.19,
+      "dex_vol_1h": 182.5,
+      "dex_vol_6h": 654.45,
+      "dex_vol_24h": 2737.01,
+      "pair_age_days": 379.98731778935183,
+      "authority": {
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "trending": false,
+      "is_new_profile": false,
+      "links": {
+        "coingecko": "https://www.coingecko.com/en/coins/humidifi",
+        "dexscreener": "https://dexscreener.com/solana/WETZjtprkDMCcUxPi9PfWnowMRZkiGGHDb9rABuRZ2U",
+        "solscan": "https://solscan.io/token/WETZjtprkDMCcUxPi9PfWnowMRZkiGGHDb9rABuRZ2U"
+      }
+    },
+    {
+      "rank": 10,
+      "score": 54,
+      "band": "weak",
+      "flags": [],
+      "parts": {
+        "momentum": 8,
+        "volumeLiquidity": 21,
+        "safety": 25,
+        "discovery": 0
+      },
+      "reasons": [
+        "$145.46M traded in 24h",
         "$3.32B DEX liquidity",
         "mint authority renounced"
       ],
@@ -644,16 +512,16 @@
       "image": "https://coin-images.coingecko.com/coins/images/12645/large/aave-token-round.png?1720472354",
       "mint": "83kw8RbTvD3192wYPfb9D3msgV2ABoEnD4hEZrUDyyVh",
       "dex": "raydium",
-      "price_usd": 89.64,
-      "market_cap": 1384724111,
-      "volume_24h": 152225743,
-      "change_24h": -1.73967,
-      "change_7d": 4.7229,
-      "liquidity_usd": 3317522991.47,
+      "price_usd": 91.66,
+      "market_cap": 1415818402,
+      "volume_24h": 145464741,
+      "change_24h": 1.91784,
+      "change_7d": 7.968,
+      "liquidity_usd": 3317522995.57,
       "dex_vol_1h": null,
-      "dex_vol_6h": 42006.57,
-      "dex_vol_24h": 132436.83,
-      "pair_age_days": 83.76936076388888,
+      "dex_vol_6h": 40806.63,
+      "dex_vol_24h": 173234.75,
+      "pair_age_days": 84.01126025462963,
       "authority": {
         "mintAuthority": null,
         "freezeAuthority": null
@@ -667,252 +535,110 @@
       }
     },
     {
-      "rank": 14,
-      "score": 52,
+      "rank": 11,
+      "score": 54,
       "band": "weak",
-      "flags": [
-        "very-new-pool"
-      ],
+      "flags": [],
       "parts": {
-        "momentum": 20,
-        "volumeLiquidity": 9.1,
-        "safety": 15,
-        "discovery": 8
+        "momentum": 6.9,
+        "volumeLiquidity": 21.8,
+        "safety": 25,
+        "discovery": 0
       },
       "reasons": [
-        "up +193.0% in 24h",
-        "mint authority renounced",
-        "fresh launch surfacing on DEX trackers"
+        "$86.96M traded in 24h",
+        "$460.24M DEX liquidity",
+        "mint authority renounced"
       ],
-      "id": null,
-      "symbol": "PUMPC",
-      "name": "PUMP Classic",
-      "image": "https://cdn.dexscreener.com/cms/images/Upi265KbkWZdET_E?width=64&height=64&fit=crop&quality=95&format=auto",
-      "mint": "CyUCqup5nzXtQzV2i5SKa5ah7213WgUB3UFau2gEdudT",
+      "id": "injective-protocol",
+      "symbol": "inj",
+      "name": "Injective",
+      "image": "https://coin-images.coingecko.com/coins/images/12882/large/Other_200x200.png?1738782212",
+      "mint": "6VuoAxntg7nFm6RH3iyWeLWuSR4A269jvP4ko4y8P9Tv",
       "dex": "raydium",
-      "price_usd": 0.00007061,
-      "market_cap": 70614,
-      "volume_24h": 99390.84,
-      "change_24h": 193,
-      "change_7d": null,
-      "liquidity_usd": 17401.08,
-      "dex_vol_1h": 99390.84,
-      "dex_vol_6h": 99390.84,
-      "dex_vol_24h": 99390.84,
-      "pair_age_days": 0.005666655092592593,
+      "price_usd": 4.92,
+      "market_cap": 492244955,
+      "volume_24h": 86955405,
+      "change_24h": 0.40967,
+      "change_7d": 3.6833,
+      "liquidity_usd": 460243209.42,
+      "dex_vol_1h": null,
+      "dex_vol_6h": 8.71,
+      "dex_vol_24h": 43.58,
+      "pair_age_days": 125.59768667824073,
       "authority": {
         "mintAuthority": null,
         "freezeAuthority": null
       },
       "trending": false,
-      "is_new_profile": true,
+      "is_new_profile": false,
       "links": {
-        "coingecko": null,
-        "dexscreener": "https://dexscreener.com/solana/CyUCqup5nzXtQzV2i5SKa5ah7213WgUB3UFau2gEdudT",
-        "solscan": "https://solscan.io/token/CyUCqup5nzXtQzV2i5SKa5ah7213WgUB3UFau2gEdudT"
+        "coingecko": "https://www.coingecko.com/en/coins/injective-protocol",
+        "dexscreener": "https://dexscreener.com/solana/6VuoAxntg7nFm6RH3iyWeLWuSR4A269jvP4ko4y8P9Tv",
+        "solscan": "https://solscan.io/token/6VuoAxntg7nFm6RH3iyWeLWuSR4A269jvP4ko4y8P9Tv"
       }
     },
     {
-      "rank": 15,
-      "score": 45,
+      "rank": 12,
+      "score": 54,
       "band": "weak",
-      "flags": [
-        "freeze-authority-active"
-      ],
+      "flags": [],
       "parts": {
-        "momentum": 6.6,
-        "volumeLiquidity": 20.3,
-        "safety": 18,
+        "momentum": 7.7,
+        "volumeLiquidity": 21.3,
+        "safety": 25,
         "discovery": 0
       },
       "reasons": [
-        "$274.05M traded in 24h",
-        "$3.90M DEX liquidity",
+        "$82.42M traded in 24h",
+        "$3.20M DEX liquidity",
         "mint authority renounced"
       ],
-      "id": "pepe",
-      "symbol": "pepe",
-      "name": "Pepe",
-      "image": "https://coin-images.coingecko.com/coins/images/29850/large/pepe-token.jpeg?1696528776",
-      "mint": "A1DBHWmtuYZMpLNXE9xr4B7crD8FAxwHSDnqnk8NwAKS",
-      "dex": "raydium",
-      "price_usd": 0.00000384,
-      "market_cap": 1617141226,
-      "volume_24h": 274046833,
-      "change_24h": -1.139,
-      "change_7d": 6.123,
-      "liquidity_usd": 3900572.14,
-      "dex_vol_1h": null,
-      "dex_vol_6h": null,
-      "dex_vol_24h": 0.52,
-      "pair_age_days": 245.13991317129629,
+      "id": "official-trump",
+      "symbol": "trump",
+      "name": "Official Trump",
+      "image": "https://coin-images.coingecko.com/coins/images/53746/large/trump.png?1737171561",
+      "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "dex": "meteora",
+      "price_usd": 0.7611,
+      "market_cap": 280511070,
+      "volume_24h": 82418133,
+      "change_24h": 5.12745,
+      "change_7d": -3.6096,
+      "liquidity_usd": 3199833.89,
+      "dex_vol_1h": 2134.89,
+      "dex_vol_6h": 86235.99,
+      "dex_vol_24h": 594292.44,
+      "pair_age_days": 704.4662704050926,
       "authority": {
         "mintAuthority": null,
-        "freezeAuthority": "GHtJKoSpeBp2P6dBouHCSN1ESJXDMniSkPViE5XNHH1T"
+        "freezeAuthority": null
       },
       "trending": false,
       "is_new_profile": false,
       "links": {
-        "coingecko": "https://www.coingecko.com/en/coins/pepe",
-        "dexscreener": "https://dexscreener.com/solana/A1DBHWmtuYZMpLNXE9xr4B7crD8FAxwHSDnqnk8NwAKS",
-        "solscan": "https://solscan.io/token/A1DBHWmtuYZMpLNXE9xr4B7crD8FAxwHSDnqnk8NwAKS"
+        "coingecko": "https://www.coingecko.com/en/coins/official-trump",
+        "dexscreener": "https://dexscreener.com/solana/6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+        "solscan": "https://solscan.io/token/6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN"
       }
     },
     {
-      "rank": 16,
-      "score": 45,
-      "band": "weak",
-      "flags": [
-        "freeze-authority-active"
-      ],
-      "parts": {
-        "momentum": 10.9,
-        "volumeLiquidity": 23.3,
-        "safety": 18,
-        "discovery": 6
-      },
-      "reasons": [
-        "$58.10M traded in 24h",
-        "$55.33M DEX liquidity",
-        "mint authority renounced"
-      ],
-      "id": "world-liberty-financial",
-      "symbol": "wlfi",
-      "name": "World Liberty Financial",
-      "image": "https://coin-images.coingecko.com/coins/images/50767/large/wlfi.png?1756438915",
-      "mint": "WwRjaN8gwQLnVvexdH21vR1gh92sFkRbP2eAzjSQfuT",
-      "dex": "raydium",
-      "price_usd": 0.00667506,
-      "market_cap": 178044566,
-      "volume_24h": 58097718,
-      "change_24h": 10.03253,
-      "change_7d": 6.8231,
-      "liquidity_usd": 55332281.72,
-      "dex_vol_1h": null,
-      "dex_vol_6h": null,
-      "dex_vol_24h": 0.52,
-      "pair_age_days": 235.99941318287037,
-      "authority": {
-        "mintAuthority": null,
-        "freezeAuthority": "GHtJKoSpeBp2P6dBouHCSN1ESJXDMniSkPViE5XNHH1T"
-      },
-      "trending": true,
-      "is_new_profile": false,
-      "links": {
-        "coingecko": "https://www.coingecko.com/en/coins/world-liberty-financial",
-        "dexscreener": "https://dexscreener.com/solana/WwRjaN8gwQLnVvexdH21vR1gh92sFkRbP2eAzjSQfuT",
-        "solscan": "https://solscan.io/token/WwRjaN8gwQLnVvexdH21vR1gh92sFkRbP2eAzjSQfuT"
-      }
-    },
-    {
-      "rank": 17,
-      "score": 45,
-      "band": "weak",
-      "flags": [
-        "freeze-authority-active"
-      ],
-      "parts": {
-        "momentum": 4.9,
-        "volumeLiquidity": 25,
-        "safety": 18,
-        "discovery": 6
-      },
-      "reasons": [
-        "$40.70M traded in 24h",
-        "$48.93M DEX liquidity",
-        "mint authority renounced"
-      ],
-      "id": "chiliz",
-      "symbol": "chz",
-      "name": "Chiliz",
-      "image": "https://coin-images.coingecko.com/coins/images/8834/large/CHZ_Token_updated.png?1696508986",
-      "mint": "9vDguocExRQTPMjvULQCKCyti4ZycqzAQmcBjg8AsHdy",
-      "dex": "raydium",
-      "price_usd": 0.00615865,
-      "market_cap": 65730584,
-      "volume_24h": 40697462,
-      "change_24h": -2.38798,
-      "change_7d": -3.6815,
-      "liquidity_usd": 48925026.19,
-      "dex_vol_1h": null,
-      "dex_vol_6h": null,
-      "dex_vol_24h": 0.52,
-      "pair_age_days": 239.25912780092594,
-      "authority": {
-        "mintAuthority": null,
-        "freezeAuthority": "GHtJKoSpeBp2P6dBouHCSN1ESJXDMniSkPViE5XNHH1T"
-      },
-      "trending": false,
-      "is_new_profile": false,
-      "links": {
-        "coingecko": "https://www.coingecko.com/en/coins/chiliz",
-        "dexscreener": "https://dexscreener.com/solana/9vDguocExRQTPMjvULQCKCyti4ZycqzAQmcBjg8AsHdy",
-        "solscan": "https://solscan.io/token/9vDguocExRQTPMjvULQCKCyti4ZycqzAQmcBjg8AsHdy"
-      }
-    },
-    {
-      "rank": 18,
-      "score": 44,
-      "band": "weak",
-      "flags": [
-        "freeze-authority-active"
-      ],
-      "parts": {
-        "momentum": 5.8,
-        "volumeLiquidity": 20.4,
-        "safety": 18,
-        "discovery": 0
-      },
-      "reasons": [
-        "$58.58M traded in 24h",
-        "$2.50B DEX liquidity",
-        "mint authority renounced"
-      ],
-      "id": "pax-gold",
-      "symbol": "paxg",
-      "name": "PAX Gold",
-      "image": "https://coin-images.coingecko.com/coins/images/9519/large/asset-paxg.png?1785284785",
-      "mint": "PAXpQGbDdyBYbq1chTzMQ1aD7pRvZzAZqNhKPrBZab5",
-      "dex": "raydium",
-      "price_usd": 3565.61,
-      "market_cap": 1545006637,
-      "volume_24h": 58579192,
-      "change_24h": -0.33777,
-      "change_7d": -2.2423,
-      "liquidity_usd": 2503955356.98,
-      "dex_vol_1h": null,
-      "dex_vol_6h": null,
-      "dex_vol_24h": 0.51,
-      "pair_age_days": 333.5949994328704,
-      "authority": {
-        "mintAuthority": null,
-        "freezeAuthority": "44Vu4e84J9sjNY4VVfFVRfjtXRSB8GCeP81LYd3BkZGD"
-      },
-      "trending": false,
-      "is_new_profile": false,
-      "links": {
-        "coingecko": "https://www.coingecko.com/en/coins/pax-gold",
-        "dexscreener": "https://dexscreener.com/solana/PAXpQGbDdyBYbq1chTzMQ1aD7pRvZzAZqNhKPrBZab5",
-        "solscan": "https://solscan.io/token/PAXpQGbDdyBYbq1chTzMQ1aD7pRvZzAZqNhKPrBZab5"
-      }
-    },
-    {
-      "rank": 19,
-      "score": 43,
+      "rank": 13,
+      "score": 53,
       "band": "weak",
       "flags": [
         "thin-liquidity"
       ],
       "parts": {
-        "momentum": 13.7,
-        "volumeLiquidity": 9.7,
+        "momentum": 23.4,
+        "volumeLiquidity": 9.8,
         "safety": 20,
         "discovery": 0
       },
       "reasons": [
-        "up +20.1% in 24h",
-        "$7.97M traded in 24h",
-        "mint authority renounced"
+        "up +47.7% in 24h",
+        "$8.97M traded in 24h",
+        "up +47.5% in 7 days"
       ],
       "id": "the9bit",
       "symbol": "9bit",
@@ -920,16 +646,16 @@
       "image": "https://coin-images.coingecko.com/coins/images/71396/large/v1.png?1767864318",
       "mint": "8kDjxrxVACw3nRfDdLtak1rnJiNbMC9BiTKPQ9b1pump",
       "dex": "raydium",
-      "price_usd": 0.04964431,
+      "price_usd": 0.061055,
       "market_cap": 0,
-      "volume_24h": 7969824,
-      "change_24h": 20.09985,
-      "change_7d": -0.3157,
-      "liquidity_usd": 4800.65,
+      "volume_24h": 8966446,
+      "change_24h": 47.68142,
+      "change_7d": 47.4512,
+      "liquidity_usd": 4777.6,
       "dex_vol_1h": null,
-      "dex_vol_6h": 2.52,
-      "dex_vol_24h": 6.31,
-      "pair_age_days": 754.8059543981482,
+      "dex_vol_6h": 3.77,
+      "dex_vol_24h": 10.08,
+      "pair_age_days": 755.0478570138889,
       "authority": {
         "mintAuthority": null,
         "freezeAuthority": null
@@ -943,16 +669,338 @@
       }
     },
     {
+      "rank": 14,
+      "score": 53,
+      "band": "weak",
+      "flags": [
+        "very-new-pool"
+      ],
+      "parts": {
+        "momentum": 20,
+        "volumeLiquidity": 9.7,
+        "safety": 15,
+        "discovery": 8
+      },
+      "reasons": [
+        "up +52.1% in 24h",
+        "mint authority renounced",
+        "fresh launch surfacing on DEX trackers"
+      ],
+      "id": null,
+      "symbol": "Ladder",
+      "name": "Ladder",
+      "image": "https://cdn.dexscreener.com/cms/images/XrHQz15phJSsfQz7?width=64&height=64&fit=crop&quality=95&format=auto",
+      "mint": "4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump",
+      "dex": "pumpswap",
+      "price_usd": 0.000042,
+      "market_cap": 41871,
+      "volume_24h": 202513.82,
+      "change_24h": 52.13,
+      "change_7d": null,
+      "liquidity_usd": 12603.21,
+      "dex_vol_1h": 202513.82,
+      "dex_vol_6h": 202513.82,
+      "dex_vol_24h": 202513.82,
+      "pair_age_days": 0.016505694444444444,
+      "authority": {
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "trending": false,
+      "is_new_profile": true,
+      "links": {
+        "coingecko": null,
+        "dexscreener": "https://dexscreener.com/solana/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump",
+        "solscan": "https://solscan.io/token/4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump"
+      }
+    },
+    {
+      "rank": 15,
+      "score": 53,
+      "band": "weak",
+      "flags": [
+        "very-new-pool"
+      ],
+      "parts": {
+        "momentum": 20,
+        "volumeLiquidity": 10.5,
+        "safety": 15,
+        "discovery": 8
+      },
+      "reasons": [
+        "up +41.7% in 24h",
+        "mint authority renounced",
+        "fresh launch surfacing on DEX trackers"
+      ],
+      "id": null,
+      "symbol": "boids",
+      "name": "boids",
+      "image": "https://cdn.dexscreener.com/cms/images/IIOVhLXom_iJ3nPS?width=64&height=64&fit=crop&quality=95&format=auto",
+      "mint": "8sQjjLypLu3QxThrztoxKcm49khcVj36ZXFXHWVCpump",
+      "dex": "pumpswap",
+      "price_usd": 0.00004558,
+      "market_cap": 45585,
+      "volume_24h": 326992.36,
+      "change_24h": 41.7,
+      "change_7d": null,
+      "liquidity_usd": 13368.1,
+      "dex_vol_1h": 149238.72,
+      "dex_vol_6h": 326992.36,
+      "dex_vol_24h": 326992.36,
+      "pair_age_days": 0.051959988425925925,
+      "authority": {
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "trending": false,
+      "is_new_profile": true,
+      "links": {
+        "coingecko": null,
+        "dexscreener": "https://dexscreener.com/solana/8sQjjLypLu3QxThrztoxKcm49khcVj36ZXFXHWVCpump",
+        "solscan": "https://solscan.io/token/8sQjjLypLu3QxThrztoxKcm49khcVj36ZXFXHWVCpump"
+      }
+    },
+    {
+      "rank": 16,
+      "score": 47,
+      "band": "weak",
+      "flags": [
+        "very-new-pool"
+      ],
+      "parts": {
+        "momentum": 20,
+        "volumeLiquidity": 3,
+        "safety": 16,
+        "discovery": 8
+      },
+      "reasons": [
+        "up +308.0% in 24h",
+        "mint authority renounced",
+        "fresh launch surfacing on DEX trackers"
+      ],
+      "id": null,
+      "symbol": "ZRC",
+      "name": "ZRC-512",
+      "image": "https://cdn.dexscreener.com/cms/images/CN_IlrG6uAPCw6yz?width=64&height=64&fit=crop&quality=95&format=auto",
+      "mint": "79tkEHLB8S3zHmpedtBASWmiUXrpRjWJCcpSmbaaAZRC",
+      "dex": "raydium",
+      "price_usd": 0.1185,
+      "market_cap": 2490129,
+      "volume_24h": 29080.42,
+      "change_24h": 308,
+      "change_7d": null,
+      "liquidity_usd": 24891.88,
+      "dex_vol_1h": 20395.52,
+      "dex_vol_6h": 29080.42,
+      "dex_vol_24h": 29080.42,
+      "pair_age_days": 0.055679594907407405,
+      "authority": {
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "trending": false,
+      "is_new_profile": true,
+      "links": {
+        "coingecko": null,
+        "dexscreener": "https://dexscreener.com/solana/79tkEHLB8S3zHmpedtBASWmiUXrpRjWJCcpSmbaaAZRC",
+        "solscan": "https://solscan.io/token/79tkEHLB8S3zHmpedtBASWmiUXrpRjWJCcpSmbaaAZRC"
+      }
+    },
+    {
+      "rank": 17,
+      "score": 45,
+      "band": "weak",
+      "flags": [
+        "freeze-authority-active"
+      ],
+      "parts": {
+        "momentum": 7.4,
+        "volumeLiquidity": 20.4,
+        "safety": 18,
+        "discovery": 0
+      },
+      "reasons": [
+        "$290.21M traded in 24h",
+        "$3.90M DEX liquidity",
+        "mint authority renounced"
+      ],
+      "id": "pepe",
+      "symbol": "pepe",
+      "name": "Pepe",
+      "image": "https://coin-images.coingecko.com/coins/images/29850/large/pepe-token.jpeg?1696528776",
+      "mint": "A1DBHWmtuYZMpLNXE9xr4B7crD8FAxwHSDnqnk8NwAKS",
+      "dex": "raydium",
+      "price_usd": 0.00000392,
+      "market_cap": 1650684064,
+      "volume_24h": 290205284,
+      "change_24h": 0.29625,
+      "change_7d": 8.0158,
+      "liquidity_usd": 3900572.14,
+      "dex_vol_1h": null,
+      "dex_vol_6h": 0.26,
+      "dex_vol_24h": 0.79,
+      "pair_age_days": 245.38180648148148,
+      "authority": {
+        "mintAuthority": null,
+        "freezeAuthority": "GHtJKoSpeBp2P6dBouHCSN1ESJXDMniSkPViE5XNHH1T"
+      },
+      "trending": false,
+      "is_new_profile": false,
+      "links": {
+        "coingecko": "https://www.coingecko.com/en/coins/pepe",
+        "dexscreener": "https://dexscreener.com/solana/A1DBHWmtuYZMpLNXE9xr4B7crD8FAxwHSDnqnk8NwAKS",
+        "solscan": "https://solscan.io/token/A1DBHWmtuYZMpLNXE9xr4B7crD8FAxwHSDnqnk8NwAKS"
+      }
+    },
+    {
+      "rank": 18,
+      "score": 45,
+      "band": "weak",
+      "flags": [
+        "freeze-authority-active"
+      ],
+      "parts": {
+        "momentum": 9.2,
+        "volumeLiquidity": 23.4,
+        "safety": 18,
+        "discovery": 0
+      },
+      "reasons": [
+        "$60.31M traded in 24h",
+        "$55.33M DEX liquidity",
+        "mint authority renounced"
+      ],
+      "id": "world-liberty-financial",
+      "symbol": "wlfi",
+      "name": "World Liberty Financial",
+      "image": "https://coin-images.coingecko.com/coins/images/50767/large/wlfi.png?1756438915",
+      "mint": "WwRjaN8gwQLnVvexdH21vR1gh92sFkRbP2eAzjSQfuT",
+      "dex": "raydium",
+      "price_usd": 0.00657766,
+      "market_cap": 175446596,
+      "volume_24h": 60310426,
+      "change_24h": 6.24515,
+      "change_7d": 5.1354,
+      "liquidity_usd": 55332281.72,
+      "dex_vol_1h": null,
+      "dex_vol_6h": 0.26,
+      "dex_vol_24h": 0.79,
+      "pair_age_days": 236.2413099074074,
+      "authority": {
+        "mintAuthority": null,
+        "freezeAuthority": "GHtJKoSpeBp2P6dBouHCSN1ESJXDMniSkPViE5XNHH1T"
+      },
+      "trending": false,
+      "is_new_profile": false,
+      "links": {
+        "coingecko": "https://www.coingecko.com/en/coins/world-liberty-financial",
+        "dexscreener": "https://dexscreener.com/solana/WwRjaN8gwQLnVvexdH21vR1gh92sFkRbP2eAzjSQfuT",
+        "solscan": "https://solscan.io/token/WwRjaN8gwQLnVvexdH21vR1gh92sFkRbP2eAzjSQfuT"
+      }
+    },
+    {
+      "rank": 19,
+      "score": 45,
+      "band": "weak",
+      "flags": [
+        "freeze-authority-active"
+      ],
+      "parts": {
+        "momentum": 6.4,
+        "volumeLiquidity": 20.4,
+        "safety": 18,
+        "discovery": 0
+      },
+      "reasons": [
+        "$58.38M traded in 24h",
+        "$2.50B DEX liquidity",
+        "mint authority renounced"
+      ],
+      "id": "pax-gold",
+      "symbol": "paxg",
+      "name": "PAX Gold",
+      "image": "https://coin-images.coingecko.com/coins/images/9519/large/asset-paxg.png?1785284785",
+      "mint": "PAXpQGbDdyBYbq1chTzMQ1aD7pRvZzAZqNhKPrBZab5",
+      "dex": "raydium",
+      "price_usd": 3591.4,
+      "market_cap": 1556181189,
+      "volume_24h": 58380700,
+      "change_24h": 0.62633,
+      "change_7d": -0.8641,
+      "liquidity_usd": 2503955356.99,
+      "dex_vol_1h": null,
+      "dex_vol_6h": 0.25,
+      "dex_vol_24h": 0.77,
+      "pair_age_days": 333.8369044907407,
+      "authority": {
+        "mintAuthority": null,
+        "freezeAuthority": "44Vu4e84J9sjNY4VVfFVRfjtXRSB8GCeP81LYd3BkZGD"
+      },
+      "trending": false,
+      "is_new_profile": false,
+      "links": {
+        "coingecko": "https://www.coingecko.com/en/coins/pax-gold",
+        "dexscreener": "https://dexscreener.com/solana/PAXpQGbDdyBYbq1chTzMQ1aD7pRvZzAZqNhKPrBZab5",
+        "solscan": "https://solscan.io/token/PAXpQGbDdyBYbq1chTzMQ1aD7pRvZzAZqNhKPrBZab5"
+      }
+    },
+    {
       "rank": 20,
-      "score": 39,
+      "score": 45,
+      "band": "weak",
+      "flags": [
+        "freeze-authority-active"
+      ],
+      "parts": {
+        "momentum": 5.9,
+        "volumeLiquidity": 25,
+        "safety": 18,
+        "discovery": 6
+      },
+      "reasons": [
+        "$40.56M traded in 24h",
+        "$48.93M DEX liquidity",
+        "mint authority renounced"
+      ],
+      "id": "chiliz",
+      "symbol": "chz",
+      "name": "Chiliz",
+      "image": "https://coin-images.coingecko.com/coins/images/8834/large/CHZ_Token_updated.png?1696508986",
+      "mint": "9vDguocExRQTPMjvULQCKCyti4ZycqzAQmcBjg8AsHdy",
+      "dex": "raydium",
+      "price_usd": 0.00642882,
+      "market_cap": 68614020,
+      "volume_24h": 40558051,
+      "change_24h": -0.82682,
+      "change_7d": -0.5316,
+      "liquidity_usd": 48925026.19,
+      "dex_vol_1h": null,
+      "dex_vol_6h": 0.26,
+      "dex_vol_24h": 0.79,
+      "pair_age_days": 239.50103030092592,
+      "authority": {
+        "mintAuthority": null,
+        "freezeAuthority": "GHtJKoSpeBp2P6dBouHCSN1ESJXDMniSkPViE5XNHH1T"
+      },
+      "trending": false,
+      "is_new_profile": false,
+      "links": {
+        "coingecko": "https://www.coingecko.com/en/coins/chiliz",
+        "dexscreener": "https://dexscreener.com/solana/9vDguocExRQTPMjvULQCKCyti4ZycqzAQmcBjg8AsHdy",
+        "solscan": "https://solscan.io/token/9vDguocExRQTPMjvULQCKCyti4ZycqzAQmcBjg8AsHdy"
+      }
+    },
+    {
+      "rank": 21,
+      "score": 38,
       "band": "weak",
       "flags": [
         "thin-liquidity",
         "very-new-pool"
       ],
       "parts": {
-        "momentum": 8.4,
-        "volumeLiquidity": 7.5,
+        "momentum": 5,
+        "volumeLiquidity": 10.1,
         "safety": 15,
         "discovery": 8
       },
@@ -962,21 +1010,21 @@
         "no freeze authority"
       ],
       "id": null,
-      "symbol": "ZSOL",
-      "name": "ZSOL",
-      "image": "https://cdn.dexscreener.com/cms/images/9gG30reFK2L9pPh0?width=64&height=64&fit=crop&quality=95&format=auto",
-      "mint": "7AfYZmna8J2CoMWd56ZDiNWZU9V8Q12zePBTbq4YZSoL",
-      "dex": "raydium",
-      "price_usd": 0.00002372,
-      "market_cap": 23727,
-      "volume_24h": 56288.45,
-      "change_24h": -1.05,
+      "symbol": "KM",
+      "name": "Kekius Maximus",
+      "image": "https://cdn.dexscreener.com/cms/images/8tKo4XIvQiS4kR8D?width=64&height=64&fit=crop&quality=95&format=auto",
+      "mint": "5d9CSrF6G3yaEy6rV6VDKaqeCMfq8RUw26mAeRbppump",
+      "dex": "pumpswap",
+      "price_usd": 0.00002439,
+      "market_cap": 24394,
+      "volume_24h": 346797.37,
+      "change_24h": -58.68,
       "change_7d": null,
-      "liquidity_usd": 9937.44,
-      "dex_vol_1h": 56288.45,
-      "dex_vol_6h": 56288.45,
-      "dex_vol_24h": 56288.45,
-      "pair_age_days": 0.012387141203703704,
+      "liquidity_usd": 9359.29,
+      "dex_vol_1h": 346797.37,
+      "dex_vol_6h": 346797.37,
+      "dex_vol_24h": 346797.37,
+      "pair_age_days": 0.037102523148148145,
       "authority": {
         "mintAuthority": null,
         "freezeAuthority": null
@@ -985,12 +1033,12 @@
       "is_new_profile": true,
       "links": {
         "coingecko": null,
-        "dexscreener": "https://dexscreener.com/solana/7AfYZmna8J2CoMWd56ZDiNWZU9V8Q12zePBTbq4YZSoL",
-        "solscan": "https://solscan.io/token/7AfYZmna8J2CoMWd56ZDiNWZU9V8Q12zePBTbq4YZSoL"
+        "dexscreener": "https://dexscreener.com/solana/5d9CSrF6G3yaEy6rV6VDKaqeCMfq8RUw26mAeRbppump",
+        "solscan": "https://solscan.io/token/5d9CSrF6G3yaEy6rV6VDKaqeCMfq8RUw26mAeRbppump"
       }
     },
     {
-      "rank": 21,
+      "rank": 22,
       "score": 37,
       "band": "weak",
       "flags": [
@@ -998,7 +1046,54 @@
         "very-new-pool"
       ],
       "parts": {
-        "momentum": 5.4,
+        "momentum": 5,
+        "volumeLiquidity": 8.5,
+        "safety": 15,
+        "discovery": 8
+      },
+      "reasons": [
+        "mint authority renounced",
+        "fresh launch surfacing on DEX trackers",
+        "no freeze authority"
+      ],
+      "id": null,
+      "symbol": "MLDSA44",
+      "name": "experiment",
+      "image": "https://cdn.dexscreener.com/cms/images/ozffjAzgKz7qts8i?width=64&height=64&fit=crop&quality=95&format=auto",
+      "mint": "9QnLDoEHLfLGhYnwFGzTzgfAXTFBDyhewM6bieMipump",
+      "dex": "pumpswap",
+      "price_usd": 0.00001017,
+      "market_cap": 10175,
+      "volume_24h": 112676.06,
+      "change_24h": -60.64,
+      "change_7d": null,
+      "liquidity_usd": 5641.31,
+      "dex_vol_1h": 112676.06,
+      "dex_vol_6h": 112676.06,
+      "dex_vol_24h": 112676.06,
+      "pair_age_days": 0.003385636574074074,
+      "authority": {
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "trending": false,
+      "is_new_profile": true,
+      "links": {
+        "coingecko": null,
+        "dexscreener": "https://dexscreener.com/solana/9QnLDoEHLfLGhYnwFGzTzgfAXTFBDyhewM6bieMipump",
+        "solscan": "https://solscan.io/token/9QnLDoEHLfLGhYnwFGzTzgfAXTFBDyhewM6bieMipump"
+      }
+    },
+    {
+      "rank": 23,
+      "score": 37,
+      "band": "weak",
+      "flags": [
+        "thin-liquidity",
+        "very-new-pool"
+      ],
+      "parts": {
+        "momentum": 5,
         "volumeLiquidity": 8.9,
         "safety": 15,
         "discovery": 8
@@ -1009,21 +1104,21 @@
         "no freeze authority"
       ],
       "id": null,
-      "symbol": "Commons",
-      "name": "The Commons",
-      "image": "https://cdn.dexscreener.com/cms/images/9Mz3DVkoVout4ON4?width=64&height=64&fit=crop&quality=95&format=auto",
-      "mint": "3VPHBqx6UBSpeVzNgVtUe6opgNoRZT4A78xtSaBopump",
+      "symbol": "7",
+      "name": "Model 7",
+      "image": "https://cdn.dexscreener.com/cms/images/4Byx-INKuahnCUce?width=64&height=64&fit=crop&quality=95&format=auto",
+      "mint": "9mkb1kKvhGsWpSYYYwjDvmdQxf2yjg88WyVmFQFTpump",
       "dex": "pumpswap",
-      "price_usd": 0.00002245,
-      "market_cap": 22427,
-      "volume_24h": 150856.22,
-      "change_24h": -9.06,
+      "price_usd": 0.000001154,
+      "market_cap": 1153,
+      "volume_24h": 149924.47,
+      "change_24h": -95.38,
       "change_7d": null,
-      "liquidity_usd": 9044.49,
-      "dex_vol_1h": 150856.22,
-      "dex_vol_6h": 150856.22,
-      "dex_vol_24h": 150856.22,
-      "pair_age_days": 0.022047766203703703,
+      "liquidity_usd": 1229.55,
+      "dex_vol_1h": 149924.47,
+      "dex_vol_6h": 149924.47,
+      "dex_vol_24h": 149924.47,
+      "pair_age_days": 0.030919039351851852,
       "authority": {
         "mintAuthority": null,
         "freezeAuthority": null
@@ -1032,153 +1127,12 @@
       "is_new_profile": true,
       "links": {
         "coingecko": null,
-        "dexscreener": "https://dexscreener.com/solana/3VPHBqx6UBSpeVzNgVtUe6opgNoRZT4A78xtSaBopump",
-        "solscan": "https://solscan.io/token/3VPHBqx6UBSpeVzNgVtUe6opgNoRZT4A78xtSaBopump"
-      }
-    },
-    {
-      "rank": 22,
-      "score": 35,
-      "band": "weak",
-      "flags": [
-        "thin-liquidity",
-        "very-new-pool"
-      ],
-      "parts": {
-        "momentum": 5,
-        "volumeLiquidity": 7.5,
-        "safety": 15,
-        "discovery": 8
-      },
-      "reasons": [
-        "mint authority renounced",
-        "fresh launch surfacing on DEX trackers",
-        "no freeze authority"
-      ],
-      "id": null,
-      "symbol": "ZADI",
-      "name": "ZADI",
-      "image": "https://cdn.dexscreener.com/cms/images/ROEZihq_ehlQETHl?width=64&height=64&fit=crop&quality=95&format=auto",
-      "mint": "FoR9tApvG1jBRLtnHbWsFaGebd46QRgHs6BUgtHXAaxA",
-      "dex": "raydium",
-      "price_usd": 0.000008668,
-      "market_cap": 8393,
-      "volume_24h": 54526.95,
-      "change_24h": -65.33,
-      "change_7d": null,
-      "liquidity_usd": 7147.12,
-      "dex_vol_1h": 54526.95,
-      "dex_vol_6h": 54526.95,
-      "dex_vol_24h": 54526.95,
-      "pair_age_days": 0.037733854166666664,
-      "authority": {
-        "mintAuthority": null,
-        "freezeAuthority": null
-      },
-      "trending": false,
-      "is_new_profile": true,
-      "links": {
-        "coingecko": null,
-        "dexscreener": "https://dexscreener.com/solana/FoR9tApvG1jBRLtnHbWsFaGebd46QRgHs6BUgtHXAaxA",
-        "solscan": "https://solscan.io/token/FoR9tApvG1jBRLtnHbWsFaGebd46QRgHs6BUgtHXAaxA"
-      }
-    },
-    {
-      "rank": 23,
-      "score": 35,
-      "band": "weak",
-      "flags": [
-        "thin-liquidity",
-        "very-new-pool"
-      ],
-      "parts": {
-        "momentum": 5,
-        "volumeLiquidity": 6.7,
-        "safety": 15,
-        "discovery": 8
-      },
-      "reasons": [
-        "mint authority renounced",
-        "fresh launch surfacing on DEX trackers",
-        "no freeze authority"
-      ],
-      "id": null,
-      "symbol": "CNC",
-      "name": "Consensual Non-Consent",
-      "image": "https://cdn.dexscreener.com/cms/images/1zysfpDQ32ZXNetJ?width=64&height=64&fit=crop&quality=95&format=auto",
-      "mint": "6yREgUfy9ctdgTEevw26es94uLZoFHvrbz5fLPabpump",
-      "dex": "pumpswap",
-      "price_usd": 0.00002089,
-      "market_cap": 20875,
-      "volume_24h": 32533.46,
-      "change_24h": -14.73,
-      "change_7d": null,
-      "liquidity_usd": 8273.25,
-      "dex_vol_1h": 15489.93,
-      "dex_vol_6h": 32533.46,
-      "dex_vol_24h": 32533.46,
-      "pair_age_days": 0.048871875,
-      "authority": {
-        "mintAuthority": null,
-        "freezeAuthority": null
-      },
-      "trending": false,
-      "is_new_profile": true,
-      "links": {
-        "coingecko": null,
-        "dexscreener": "https://dexscreener.com/solana/6yREgUfy9ctdgTEevw26es94uLZoFHvrbz5fLPabpump",
-        "solscan": "https://solscan.io/token/6yREgUfy9ctdgTEevw26es94uLZoFHvrbz5fLPabpump"
+        "dexscreener": "https://dexscreener.com/solana/9mkb1kKvhGsWpSYYYwjDvmdQxf2yjg88WyVmFQFTpump",
+        "solscan": "https://solscan.io/token/9mkb1kKvhGsWpSYYYwjDvmdQxf2yjg88WyVmFQFTpump"
       }
     },
     {
       "rank": 24,
-      "score": 34,
-      "band": "avoid",
-      "flags": [
-        "thin-liquidity",
-        "very-new-pool"
-      ],
-      "parts": {
-        "momentum": 8,
-        "volumeLiquidity": 3.3,
-        "safety": 15,
-        "discovery": 8
-      },
-      "reasons": [
-        "mint authority renounced",
-        "fresh launch surfacing on DEX trackers",
-        "no freeze authority"
-      ],
-      "id": null,
-      "symbol": "Silbón",
-      "name": "El Silbón",
-      "image": "https://cdn.dexscreener.com/cms/images/7XmbxgkNaVYUhymK?width=64&height=64&fit=crop&quality=95&format=auto",
-      "mint": "9AzueFsKGUH2GofW5DApxq3Vob8TUGYPyjUatR84pump",
-      "dex": "pumpswap",
-      "price_usd": 0.00002304,
-      "market_cap": 23049,
-      "volume_24h": 7579.73,
-      "change_24h": -1.95,
-      "change_7d": null,
-      "liquidity_usd": 8726.87,
-      "dex_vol_1h": 7579.73,
-      "dex_vol_6h": 7579.73,
-      "dex_vol_24h": 7579.73,
-      "pair_age_days": 0.02783064814814815,
-      "authority": {
-        "mintAuthority": null,
-        "freezeAuthority": null
-      },
-      "trending": false,
-      "is_new_profile": true,
-      "links": {
-        "coingecko": null,
-        "dexscreener": "https://dexscreener.com/solana/9AzueFsKGUH2GofW5DApxq3Vob8TUGYPyjUatR84pump",
-        "solscan": "https://solscan.io/token/9AzueFsKGUH2GofW5DApxq3Vob8TUGYPyjUatR84pump"
-      }
-    },
-    {
-      "rank": 25,
       "score": 33,
       "band": "avoid",
       "flags": [
@@ -1186,8 +1140,8 @@
         "very-new-pool"
       ],
       "parts": {
-        "momentum": 1.8,
-        "volumeLiquidity": 8.1,
+        "momentum": 5,
+        "volumeLiquidity": 5,
         "safety": 15,
         "discovery": 8
       },
@@ -1197,21 +1151,21 @@
         "no freeze authority"
       ],
       "id": null,
-      "symbol": "Shari ",
-      "name": "The Dwarf Goat",
-      "image": "https://cdn.dexscreener.com/cms/images/MguJQXhaSY6qJizS?width=64&height=64&fit=crop&quality=95&format=auto",
-      "mint": "4Ab3kSQNpTHEcT4TtVxphqPPq4ZnbQ2qEEKzkTKRpump",
+      "symbol": "HENTAI",
+      "name": "Sakura Hentai",
+      "image": "https://cdn.dexscreener.com/cms/images/FGqJiej83z34A4As?width=64&height=64&fit=crop&quality=95&format=auto",
+      "mint": "CULT9bTDd6UVVMfwNviBgfkNv5tARvDWoGreJRhentai",
       "dex": "pumpswap",
-      "price_usd": 0.000004447,
-      "market_cap": 4442,
-      "volume_24h": 82957.22,
-      "change_24h": -83.94,
+      "price_usd": 0.00001197,
+      "market_cap": 11961,
+      "volume_24h": 6306.04,
+      "change_24h": -54.61,
       "change_7d": null,
-      "liquidity_usd": 3266.79,
-      "dex_vol_1h": 5963.65,
-      "dex_vol_6h": 82957.22,
-      "dex_vol_24h": 82957.22,
-      "pair_age_days": 0.07475109953703704,
+      "liquidity_usd": 6324.24,
+      "dex_vol_1h": 6306.04,
+      "dex_vol_6h": 6306.04,
+      "dex_vol_24h": 6306.04,
+      "pair_age_days": 0.009712349537037037,
       "authority": {
         "mintAuthority": null,
         "freezeAuthority": null
@@ -1220,121 +1174,73 @@
       "is_new_profile": true,
       "links": {
         "coingecko": null,
-        "dexscreener": "https://dexscreener.com/solana/4Ab3kSQNpTHEcT4TtVxphqPPq4ZnbQ2qEEKzkTKRpump",
-        "solscan": "https://solscan.io/token/4Ab3kSQNpTHEcT4TtVxphqPPq4ZnbQ2qEEKzkTKRpump"
+        "dexscreener": "https://dexscreener.com/solana/CULT9bTDd6UVVMfwNviBgfkNv5tARvDWoGreJRhentai",
+        "solscan": "https://solscan.io/token/CULT9bTDd6UVVMfwNviBgfkNv5tARvDWoGreJRhentai"
+      }
+    },
+    {
+      "rank": 25,
+      "score": 30,
+      "band": "avoid",
+      "flags": [
+        "mint-authority-active",
+        "freeze-authority-active"
+      ],
+      "parts": {
+        "momentum": 12.5,
+        "volumeLiquidity": 13.9,
+        "safety": 6,
+        "discovery": 6
+      },
+      "reasons": [
+        "$3.88M traded in 24h",
+        "small cap ($34.54M) with real volume"
+      ],
+      "id": "anthropic-xstock",
+      "symbol": "antx",
+      "name": "Anthropic xStock",
+      "image": "https://coin-images.coingecko.com/coins/images/102180104/large/ANTx.png?1793861573",
+      "mint": "XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL",
+      "dex": "orca",
+      "price_usd": 152.57,
+      "market_cap": 34542452,
+      "volume_24h": 3876794,
+      "change_24h": 12.15109,
+      "change_7d": 13.7841,
+      "liquidity_usd": 180493.48,
+      "dex_vol_1h": 3554.19,
+      "dex_vol_6h": 120460.66,
+      "dex_vol_24h": 175008.97,
+      "pair_age_days": 25.026953171296295,
+      "authority": {
+        "mintAuthority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj",
+        "freezeAuthority": "91XxqBuCppj6vL9zTqjB651Fb6GoNgv2NU4o7aAueZ8c"
+      },
+      "trending": false,
+      "is_new_profile": false,
+      "links": {
+        "coingecko": "https://www.coingecko.com/en/coins/anthropic-xstock",
+        "dexscreener": "https://dexscreener.com/solana/XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL",
+        "solscan": "https://solscan.io/token/XsYzw7XHj8K2WHeoeNQVyevMmzjzXfcJ8tQ4FmdN1DL"
       }
     },
     {
       "rank": 26,
-      "score": 32,
-      "band": "avoid",
-      "flags": [
-        "thin-liquidity",
-        "very-new-pool"
-      ],
-      "parts": {
-        "momentum": 8.6,
-        "volumeLiquidity": 0,
-        "safety": 15,
-        "discovery": 8
-      },
-      "reasons": [
-        "mint authority renounced",
-        "fresh launch surfacing on DEX trackers",
-        "no freeze authority"
-      ],
-      "id": null,
-      "symbol": "QCAT",
-      "name": "Quantum Cat",
-      "image": "https://cdn.dexscreener.com/cms/images/ILIweHnbUBOrjdIO?width=64&height=64&fit=crop&quality=95&format=auto",
-      "mint": "FqevpLv14RRbRQrfnwjmkoAgbjQiscRwEvUimooQavvi",
-      "dex": "meteora",
-      "price_usd": 0.00001644,
-      "market_cap": 16449,
-      "volume_24h": 4.29,
-      "change_24h": -0.27,
-      "change_7d": null,
-      "liquidity_usd": 0.01,
-      "dex_vol_1h": 4.29,
-      "dex_vol_6h": 4.29,
-      "dex_vol_24h": 4.29,
-      "pair_age_days": 0.0263296875,
-      "authority": {
-        "mintAuthority": null,
-        "freezeAuthority": null
-      },
-      "trending": false,
-      "is_new_profile": true,
-      "links": {
-        "coingecko": null,
-        "dexscreener": "https://dexscreener.com/solana/FqevpLv14RRbRQrfnwjmkoAgbjQiscRwEvUimooQavvi",
-        "solscan": "https://solscan.io/token/FqevpLv14RRbRQrfnwjmkoAgbjQiscRwEvUimooQavvi"
-      }
-    },
-    {
-      "rank": 27,
-      "score": 31,
-      "band": "avoid",
-      "flags": [
-        "thin-liquidity",
-        "very-new-pool"
-      ],
-      "parts": {
-        "momentum": 0,
-        "volumeLiquidity": 7.7,
-        "safety": 15,
-        "discovery": 8
-      },
-      "reasons": [
-        "mint authority renounced",
-        "fresh launch surfacing on DEX trackers",
-        "no freeze authority"
-      ],
-      "id": null,
-      "symbol": "Life",
-      "name": "Life Before AI",
-      "image": "https://cdn.dexscreener.com/cms/images/P0yvCfkJLt-KGqtc?width=64&height=64&fit=crop&quality=95&format=auto",
-      "mint": "hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump",
-      "dex": "pumpswap",
-      "price_usd": 0.000001718,
-      "market_cap": 1717,
-      "volume_24h": 62662.34,
-      "change_24h": -92.96,
-      "change_7d": null,
-      "liquidity_usd": 1646.26,
-      "dex_vol_1h": 224.28,
-      "dex_vol_6h": 62662.34,
-      "dex_vol_24h": 62662.34,
-      "pair_age_days": 0.1084853587962963,
-      "authority": {
-        "mintAuthority": null,
-        "freezeAuthority": null
-      },
-      "trending": false,
-      "is_new_profile": true,
-      "links": {
-        "coingecko": null,
-        "dexscreener": "https://dexscreener.com/solana/hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump",
-        "solscan": "https://solscan.io/token/hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump"
-      }
-    },
-    {
-      "rank": 28,
       "score": 30,
       "band": "avoid",
       "flags": [
         "mint-authority-active"
       ],
       "parts": {
-        "momentum": 10.3,
-        "volumeLiquidity": 15.9,
+        "momentum": 11.5,
+        "volumeLiquidity": 16.9,
         "safety": 15,
         "discovery": 6
       },
       "reasons": [
-        "$6.38M traded in 24h",
+        "$8.28M traded in 24h",
         "no freeze authority",
-        "small cap ($27.16M) with real volume"
+        "small cap ($27.98M) with real volume"
       ],
       "id": "bio-protocol",
       "symbol": "bio",
@@ -1342,16 +1248,16 @@
       "image": "https://coin-images.coingecko.com/coins/images/53022/large/bio.jpg?1735011002",
       "mint": "bioJ9JTqW62MLz7UKHU69gtKhPpGi1BQhccj2kmSvUJ",
       "dex": "raydium",
-      "price_usd": 0.01266346,
-      "market_cap": 27163486,
-      "volume_24h": 6377278,
-      "change_24h": 5.86675,
-      "change_7d": 14.8914,
-      "liquidity_usd": 182695.39,
-      "dex_vol_1h": 279.12,
-      "dex_vol_6h": 1690.73,
-      "dex_vol_24h": 7068.45,
-      "pair_age_days": 713.1011657523148,
+      "price_usd": 0.01304316,
+      "market_cap": 27977947,
+      "volume_24h": 8278092,
+      "change_24h": 7.8398,
+      "change_7d": 18.4335,
+      "liquidity_usd": 186970.11,
+      "dex_vol_1h": 141.54,
+      "dex_vol_6h": 4635.41,
+      "dex_vol_24h": 11064.9,
+      "pair_age_days": 713.3430737847223,
       "authority": {
         "mintAuthority": "9DibuWf7HEomcDcLMZEaAE3bsXtMLhXUBMSVXvNAqvBE",
         "freezeAuthority": null
@@ -1365,7 +1271,53 @@
       }
     },
     {
-      "rank": 29,
+      "rank": 27,
+      "score": 30,
+      "band": "avoid",
+      "flags": [
+        "mint-authority-active",
+        "freeze-authority-active"
+      ],
+      "parts": {
+        "momentum": 11.9,
+        "volumeLiquidity": 17.3,
+        "safety": 10,
+        "discovery": 0
+      },
+      "reasons": [
+        "$28.95M traded in 24h",
+        "$583.3K DEX liquidity"
+      ],
+      "id": "virtual-protocol",
+      "symbol": "virtual",
+      "name": "Virtuals Protocol",
+      "image": "https://coin-images.coingecko.com/coins/images/34057/large/LOGOMARK.png?1708356054",
+      "mint": "3iQL8BFS2vE7mww4ehAqQHAsbmRNCrPxizWAT2Zfyr9y",
+      "dex": "meteora",
+      "price_usd": 0.306184,
+      "market_cap": 201586995,
+      "volume_24h": 28948898,
+      "change_24h": 7.6596,
+      "change_7d": 22.402,
+      "liquidity_usd": 583298.68,
+      "dex_vol_1h": 957.75,
+      "dex_vol_6h": 10194.02,
+      "dex_vol_24h": 38029.17,
+      "pair_age_days": 685.6091075231482,
+      "authority": {
+        "mintAuthority": "73M3HYPrymxxahrpDWoi3PTVkyyihn8PaDsdU7gHR78m",
+        "freezeAuthority": "CseLuNiqshU7H76PYQTNdtxeztUx6iZUZmWXa2DvAJfF"
+      },
+      "trending": false,
+      "is_new_profile": false,
+      "links": {
+        "coingecko": "https://www.coingecko.com/en/coins/virtual-protocol",
+        "dexscreener": "https://dexscreener.com/solana/3iQL8BFS2vE7mww4ehAqQHAsbmRNCrPxizWAT2Zfyr9y",
+        "solscan": "https://solscan.io/token/3iQL8BFS2vE7mww4ehAqQHAsbmRNCrPxizWAT2Zfyr9y"
+      }
+    },
+    {
+      "rank": 28,
       "score": 20,
       "band": "avoid",
       "flags": [
@@ -1373,32 +1325,32 @@
         "very-new-pool"
       ],
       "parts": {
-        "momentum": 0,
-        "volumeLiquidity": 7.4,
+        "momentum": 20,
+        "volumeLiquidity": 6.3,
         "safety": 15,
         "discovery": 8
       },
       "reasons": [
+        "up +599.0% in 24h",
         "mint authority renounced",
-        "fresh launch surfacing on DEX trackers",
-        "no freeze authority"
+        "fresh launch surfacing on DEX trackers"
       ],
       "id": null,
-      "symbol": "FOMOC",
-      "name": "FOMO Classic",
-      "image": "https://cdn.dexscreener.com/cms/images/o4XMMNEy3oBUER2U?width=64&height=64&fit=crop&quality=95&format=auto",
-      "mint": "GYiixv9ASPXpF6ZMH17MC28Zqf9kZ8rsdNZziHNHpump",
+      "symbol": "PUMPAGOTCHI",
+      "name": "Pumpagotchi",
+      "image": "https://cdn.dexscreener.com/cms/images/Iw31dnVDKhfS_w4Z?width=64&height=64&fit=crop&quality=95&format=auto",
+      "mint": "41rKE7NUpj1Zjwhmox2c5VLQ52skgztmM6Z4ZSuCpump",
       "dex": "pumpfun",
-      "price_usd": 0.000001945,
-      "market_cap": 1945.84,
-      "volume_24h": 53580.5,
-      "change_24h": -12.93,
+      "price_usd": 0.00001182,
+      "market_cap": 11828.67,
+      "volume_24h": 24017.48,
+      "change_24h": 599,
       "change_7d": null,
       "liquidity_usd": null,
-      "dex_vol_1h": 492.5,
-      "dex_vol_6h": 53580.5,
-      "dex_vol_24h": 53580.5,
-      "pair_age_days": 0.05114410879629629,
+      "dex_vol_1h": 24017.48,
+      "dex_vol_6h": 24017.48,
+      "dex_vol_24h": 24017.48,
+      "pair_age_days": 0.013671365740740741,
       "authority": {
         "mintAuthority": null,
         "freezeAuthority": null
@@ -1407,8 +1359,55 @@
       "is_new_profile": true,
       "links": {
         "coingecko": null,
-        "dexscreener": "https://dexscreener.com/solana/GYiixv9ASPXpF6ZMH17MC28Zqf9kZ8rsdNZziHNHpump",
-        "solscan": "https://solscan.io/token/GYiixv9ASPXpF6ZMH17MC28Zqf9kZ8rsdNZziHNHpump"
+        "dexscreener": "https://dexscreener.com/solana/41rKE7NUpj1Zjwhmox2c5VLQ52skgztmM6Z4ZSuCpump",
+        "solscan": "https://solscan.io/token/41rKE7NUpj1Zjwhmox2c5VLQ52skgztmM6Z4ZSuCpump"
+      }
+    },
+    {
+      "rank": 29,
+      "score": 20,
+      "band": "avoid",
+      "flags": [
+        "no-dex-liquidity",
+        "very-new-pool"
+      ],
+      "parts": {
+        "momentum": 20,
+        "volumeLiquidity": 7.4,
+        "safety": 15,
+        "discovery": 8
+      },
+      "reasons": [
+        "up +527.0% in 24h",
+        "mint authority renounced",
+        "fresh launch surfacing on DEX trackers"
+      ],
+      "id": null,
+      "symbol": "VIBED",
+      "name": "Vibed",
+      "image": "https://cdn.dexscreener.com/cms/images/yA9z4U06TtKMUedm?width=64&height=64&fit=crop&quality=95&format=auto",
+      "mint": "EpBz95MxEbonJdZom256qMS78qzBnnvxZWre25D9pump",
+      "dex": "pumpfun",
+      "price_usd": 0.00001331,
+      "market_cap": 13319.2,
+      "volume_24h": 53439.02,
+      "change_24h": 527,
+      "change_7d": null,
+      "liquidity_usd": null,
+      "dex_vol_1h": 53439.02,
+      "dex_vol_6h": 53439.02,
+      "dex_vol_24h": 53439.02,
+      "pair_age_days": 0.010900856481481482,
+      "authority": {
+        "mintAuthority": null,
+        "freezeAuthority": null
+      },
+      "trending": false,
+      "is_new_profile": true,
+      "links": {
+        "coingecko": null,
+        "dexscreener": "https://dexscreener.com/solana/EpBz95MxEbonJdZom256qMS78qzBnnvxZWre25D9pump",
+        "solscan": "https://solscan.io/token/EpBz95MxEbonJdZom256qMS78qzBnnvxZWre25D9pump"
       }
     },
     {
@@ -1420,32 +1419,32 @@
         "very-new-pool"
       ],
       "parts": {
-        "momentum": 20,
-        "volumeLiquidity": 7.2,
+        "momentum": 5,
+        "volumeLiquidity": 7.7,
         "safety": 15,
         "discovery": 8
       },
       "reasons": [
-        "up +451.0% in 24h",
         "mint authority renounced",
-        "fresh launch surfacing on DEX trackers"
+        "fresh launch surfacing on DEX trackers",
+        "no freeze authority"
       ],
       "id": null,
-      "symbol": "VANTA",
-      "name": "vanta",
-      "image": "https://cdn.dexscreener.com/cms/images/TJpQ5H_XI-S9XJA0?width=64&height=64&fit=crop&quality=95&format=auto",
-      "mint": "5jPE64BGcpGPQ3h2nzFTcg5pX3jbb8ujSEGJ4kpXpump",
+      "symbol": "BABYELON",
+      "name": "Offical Baby Elon",
+      "image": "https://cdn.dexscreener.com/cms/images/ir9LOJBPmzWOnx36?width=64&height=64&fit=crop&quality=95&format=auto",
+      "mint": "HF4NAYsqkehVtva9YpxRiugQeozrwX8Zxfo7hU5Rpump",
       "dex": "pumpfun",
-      "price_usd": 0.000009369,
-      "market_cap": 9369.85,
-      "volume_24h": 45032.33,
-      "change_24h": 451,
+      "price_usd": 0.000001881,
+      "market_cap": 1881.6,
+      "volume_24h": 63352.45,
+      "change_24h": -61.79,
       "change_7d": null,
       "liquidity_usd": null,
-      "dex_vol_1h": 7523.96,
-      "dex_vol_6h": 45032.33,
-      "dex_vol_24h": 45032.33,
-      "pair_age_days": 0.11794924768518518,
+      "dex_vol_1h": 63352.45,
+      "dex_vol_6h": 63352.45,
+      "dex_vol_24h": 63352.45,
+      "pair_age_days": 0.01847758101851852,
       "authority": {
         "mintAuthority": null,
         "freezeAuthority": null
@@ -1454,8 +1453,8 @@
       "is_new_profile": true,
       "links": {
         "coingecko": null,
-        "dexscreener": "https://dexscreener.com/solana/5jPE64BGcpGPQ3h2nzFTcg5pX3jbb8ujSEGJ4kpXpump",
-        "solscan": "https://solscan.io/token/5jPE64BGcpGPQ3h2nzFTcg5pX3jbb8ujSEGJ4kpXpump"
+        "dexscreener": "https://dexscreener.com/solana/HF4NAYsqkehVtva9YpxRiugQeozrwX8Zxfo7hU5Rpump",
+        "solscan": "https://solscan.io/token/HF4NAYsqkehVtva9YpxRiugQeozrwX8Zxfo7hU5Rpump"
       }
     }
   ]
